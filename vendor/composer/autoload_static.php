@@ -108,6 +108,7 @@ class ComposerStaticInit8b15be3dd623a42795393eff9f9c668f
         'Wareferry\\Hive\\Premium\\Core\\ExpiryEmail' => __DIR__ . '/../..' . '/src/Premium/Core/ExpiryEmail.php',
         'Wareferry\\Hive\\Premium\\Core\\MigrationPro' => __DIR__ . '/../..' . '/src/Premium/Core/MigrationPro.php',
         'Wareferry\\Hive\\Premium\\Core\\PartialShipmentEmail' => __DIR__ . '/../..' . '/src/Premium/Core/PartialShipmentEmail.php',
+        'Wareferry\\Hive\\Premium\\Core\\PartialShipmentNotifier' => __DIR__ . '/../..' . '/src/Premium/Core/PartialShipmentNotifier.php',
         'Wareferry\\Hive\\Premium\\Core\\ProductRegistrar' => __DIR__ . '/../..' . '/src/Premium/Core/ProductRegistrar.php',
         'Wareferry\\Hive\\Premium\\Core\\Router' => __DIR__ . '/../..' . '/src/Premium/Core/Router.php',
         'Wareferry\\Hive\\Premium\\Core\\RoutingSettings' => __DIR__ . '/../..' . '/src/Premium/Core/RoutingSettings.php',

@@ -93,6 +93,7 @@ return array(
     'Wareferry\\Hive\\Premium\\Core\\ExpiryEmail' => $baseDir . '/src/Premium/Core/ExpiryEmail.php',
     'Wareferry\\Hive\\Premium\\Core\\MigrationPro' => $baseDir . '/src/Premium/Core/MigrationPro.php',
     'Wareferry\\Hive\\Premium\\Core\\PartialShipmentEmail' => $baseDir . '/src/Premium/Core/PartialShipmentEmail.php',
+    'Wareferry\\Hive\\Premium\\Core\\PartialShipmentNotifier' => $baseDir . '/src/Premium/Core/PartialShipmentNotifier.php',
     'Wareferry\\Hive\\Premium\\Core\\ProductRegistrar' => $baseDir . '/src/Premium/Core/ProductRegistrar.php',
     'Wareferry\\Hive\\Premium\\Core\\Router' => $baseDir . '/src/Premium/Core/Router.php',
     'Wareferry\\Hive\\Premium\\Core\\RoutingSettings' => $baseDir . '/src/Premium/Core/RoutingSettings.php',
